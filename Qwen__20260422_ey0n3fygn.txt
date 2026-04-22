@@ -1,0 +1,5 @@
+/
+├── index.html      # Point d'entrée
+├── css/styles.css  # Styles
+├── js/app.js       # Logique
+└── README.md       # Ce fichier

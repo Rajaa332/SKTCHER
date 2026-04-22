@@ -1,0 +1,8 @@
+📁 hydraulic-sketcher/          ← Dossier racine du projet
+│
+├── 📄 index.html              ← OBLIGATOIRE (point d'entrée)
+├── 📁 css/                    ← Dossier pour styles
+│   └── 🎨 styles.css          ← Optionnel (si code séparé)
+├── 📁 js/                     ← Dossier pour scripts  
+│   └── ⚙ app.js              ← Optionnel (si code séparé)
+└── 📝 README.md              ← Recommandé
